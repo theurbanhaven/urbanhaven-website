@@ -446,14 +446,14 @@ export default function PrivacyPolicy() {
                 <p className="mt-2 font-['Poppins'] text-[#333333]">
                   Grievance Officer:
                   <br />
-                  Name: Vineet Kumar
+                  Name: Karan Bhardwaj
                   <br />
                   Email:{" "}
                   <a href="mailto:vineet@theurbanhaven.in">
-                    vineet@theurbanhaven.in
+                    tech@theurbanhaven.in
                   </a>
                   <br />
-                  Tel: <a href="tel:+919211234572">+91-9211234572</a>
+                  Tel: <a href="tel:+919319608686">+91-9319608686</a>
                 </p>
               </div>
             </section>

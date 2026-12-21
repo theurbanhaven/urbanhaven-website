@@ -12,13 +12,13 @@ export default function ContactInfoSection() {
     {
       icon: Contact,
       title: "Phone",
-      line1: "+91-92113 24572",
+      line1: "+91-9319608686",
       line2: "Tue-Sun (9 am-6 pm)"
     },
     {
       icon: Email,
       title: "Email",
-      line1: "vinit@urbanhaven.in",
+      line1: "tech@theurbanhaven.in",
       line2: "24-hour response time"
     },
     {

@@ -1,18 +1,14 @@
 "use client";
 import Image from "next/image";
-import Pranay from "@/public/AboutUs/pranayphoto 1.svg";
+import Pranay1 from "@/public/AboutUs/Pranay-photo.jpeg";
 import Manish from "@/public/AboutUs/Manish.svg";
 import Karan from "@/public/AboutUs/Karan.svg";
 import Vaibhav from "@/public/AboutUs/Vaibhav.svg";
 import Kavita from "@/public/AboutUs/Kavita.svg";
-// import Ankitesh from "@/public/AboutUs/Ankitesh.svg";
-import Sahils from "@/public/AboutUs/Sahils.svg";
-import Vyomika from "@/public/AboutUs/Vyomika.svg";
-import Kirti from "@/public/AboutUs/Kirti.svg";
-import Rijwal from "@/public/AboutUs/Rijwal.png";
-import Nitin from "@/public/AboutUs/Nitin.svg";
-
-// import Vaishnavi from "@/public/AboutUs/Vaishnavi.svg";
+import Drishti from "@/public/AboutUs/Drishti_round.png";
+import Disha from "@/public/AboutUs/Disha_round.png";
+import Nishant from "@/public/AboutUs/Nishant1.png";
+import Prasant from "@/public/AboutUs/Prasant.png";
 
 export default function TeamSection() {
   const coFounders = [
@@ -36,15 +32,23 @@ export default function TeamSection() {
 
   const urbanHavenTeam = [
     { name: "Kavita Joshi", role: "Senior Interior Designer", image: Kavita },
-    { name: "Kirti Pahuja", role: "Interior Designer + HR", image: Kirti },
-    { name: "Sahil", role: "Interior Designer (Production)", image: Sahils },
-    { name: "Vyomika Saxena", role: "Interior Designer", image: Vyomika },
-    { name: "Vineet Kumar", role: "Interior Consultant", image: "" },
-    // { name: "Ankitesh Thakur", role: "Marketing Consultant", image: Ankitesh },
-    { name: "Pranay Kumar", role: "Software Developer", image: Pranay },
-    { name: "Sagnik Saha", role: "Graphic & UI/UX Designer", image: "" },
-    { name: "Rijwal Rajta", role: "Interior Consultant", image: Rijwal },
-    { name: "Nitin Yadav", role: "Sales Manager", image: Nitin }
+    {
+      name: "Disha Gupta",
+      role: "Interior Designer",
+      image: Disha
+    },
+    { name: "Drishti Sharma", role: "Interior Designer", image: Drishti },
+    { name: "Pranay Singh", role: "Software Developer", image: Pranay1 },
+    {
+      name: "Nishant Yadav",
+      role: "Business Development Associate",
+      image: Nishant
+    },
+    {
+      name: "Prasant Mohanty",
+      role: "Business Development Associate",
+      image: Prasant
+    }
   ];
 
   return (

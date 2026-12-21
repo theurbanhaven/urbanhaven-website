@@ -162,7 +162,7 @@ export default function Footer() {
           </div>
 
           <p className="text-base text-[#495057] text-center font-normal font-['Poppins'] mt-3 md:mt-0">
-            © 2025 UrbanHaven. All rights reserved.
+            © 2026 UrbanHaven. All rights reserved.
           </p>
         </div>
       </div>
